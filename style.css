@@ -1,0 +1,16 @@
+:root { --ink:#14110F; --ink2:#29241F; --cin:#E2483D; --paper:#F6F0E4; --gold:#D9A441; --muted:#6f655b; }
+@media (prefers-color-scheme: dark) { :root { --paper:#14110F; --ink:#F6F0E4; --ink2:#e8dfcf; --muted:#b4a99b; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font: 16px/1.7 -apple-system, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 18px 64px; }
+header { display:flex; gap:16px; align-items:center; margin-bottom: 10px; }
+header img { width:72px; height:72px; border-radius:18px; }
+h1 { font-family: "Songti SC", "STSong", serif; font-size: 34px; margin:0; letter-spacing: .02em; }
+h2 { font-family: "Songti SC", "STSong", serif; font-size: 26px; margin: 36px 0 8px; border-bottom: 2px solid var(--cin); display:inline-block; }
+h3 { font-size: 18px; margin: 24px 0 4px; }
+a { color: var(--cin); }
+.muted { color: var(--muted); font-size: 14px; }
+nav { display:flex; gap:14px; flex-wrap:wrap; margin: 10px 0 8px; font-size: 15px; }
+.card { background: rgba(127,127,127,.08); border-radius: 16px; padding: 14px 18px; margin: 14px 0; }
+.seal { display:inline-block; background: var(--cin); color:#F6F0E4; font-family:"Songti SC",serif; font-weight:700; border-radius:6px; padding:0 8px; transform: rotate(-4deg); }
+ul { padding-left: 1.2em; }
